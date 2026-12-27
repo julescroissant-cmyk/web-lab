@@ -1,0 +1,56 @@
+## web-lab
+
+- **Statut :** en pause. Ce statut est déduit de l'absence de commit depuis le 16 novembre 2026.
+- **Objectif :** présenter le parcours et les réalisations de Jules Croissant sur un site web, sous deux formes : un couloir en 3D à parcourir et un faux bureau d'ordinateur à explorer.
+- **Où on en est :**
+  - Une page d'accueil mène aux deux sites, « Corridor » (le couloir) et « Desktop » (le bureau), et le tout est en ligne.
+  - Le dernier commit date du 16 novembre 2026 : il ajoute au bureau un raccourci qui ouvre le couloir dans une fenêtre.
+- **Décisions prises :**
+  - Chaque site tient dans un seul fichier HTML, sans étape de construction ni installation. La raison n'est pas écrite.
+  - Le couloir utilise la bibliothèque Three.js (version 0.160.0), chargée depuis Internet, pour afficher la 3D.
+  - Les vidéos des projets restent sur YouTube et sont lues dans la page. La raison n'est pas écrite.
+  - Les textes et les listes de projets sont regroupés en haut du script de chaque page, sous le repère « Contenu », pour être faciles à modifier.
+  - L'adresse e-mail est encodée dans le code, pour gêner les robots qui collectent les adresses.
+  - Les images du mur se chargent au fur et à mesure, parce que c'est important sur téléphone.
+  - Le couloir ne se charge dans le bureau qu'à l'ouverture de sa fenêtre, à cause de l'affichage 3D.
+  - Le couloir suit le thème clair ou sombre de l'appareil. La raison n'est pas écrite.
+- **Tâches ouvertes :** aucune liste de tâches n'existe dans le projet. Celles-ci sont déduites du code.
+  - Corriger le titre de l'onglet du bureau, qui affiche encore « Alex — Desktop » (`desktop/index.html`, ligne 6).
+  - Choisir un lien de prise de rendez-vous et le renseigner dans `callUrl`, car le bouton est masqué tant qu'il est vide.
+  - Rédiger les descriptions des projets du couloir, qui sont toutes vides.
+  - Compléter les années des projets, qui manquent presque partout sauf pour la présidentielle 2022.
+  - Ajouter la vidéo du « Premier doc 52′ », seul projet du bureau sans lien YouTube.
+- **Où ça vit :**
+  - Dossier lu pour cette note : `/home/user/web-lab`, sur une machine cloud temporaire de Claude Code, et non sur ton ordinateur.
+  - Dépôt : https://github.com/julescroissant-cmyk/web-lab (public).
+  - Site en ligne : https://julescroissant-cmyk.github.io/web-lab/, hébergé par GitHub Pages. Le dernier déploiement, réussi, date du 16 novembre 2026.
+  - Branche déployée, qui est aussi la branche par défaut : `claude/sharp-hawking-qt5ylq`.
+- **Comment le lancer :**
+  - `git clone https://github.com/julescroissant-cmyk/web-lab.git` récupère le projet.
+  - `cd web-lab && python3 -m http.server 8000` démarre un petit serveur local.
+  - Il faut ensuite ouvrir `http://localhost:8000` dans un navigateur, avec une connexion Internet pour la 3D, les polices et les vidéos.
+- **Dépendances et accès :**
+  - GitHub et GitHub Pages servent au code et à l'hébergement. Il faut un accès au compte `julescroissant-cmyk` pour publier.
+  - YouTube fournit les vidéos et leurs miniatures.
+  - jsDelivr fournit la bibliothèque Three.js.
+  - Google Fonts fournit les polices.
+  - LinkedIn est seulement un lien.
+  - Je n'ai trouvé aucune clé ni aucun mot de passe dans les fichiers actuels, et le site n'en demande pas.
+- **À ne pas refaire :** ces points viennent des commentaires du code et de l'historique.
+  - Ne pas compter sur la miniature YouTube en plus haute définition : elle n'existe pas toujours, et une image de secours est prévue.
+  - Ne pas afficher le fond d'écran à l'hydravion sur téléphone : il est trop chargé derrière les icônes.
+  - Ne pas remettre l'image animée de Vegeta en GIF : la vidéo est bien plus légère.
+  - Ne pas garder le fond peint sous forme de dessin actif : le navigateur peut l'effacer pour libérer de la mémoire, donc il est converti en image.
+  - Ne pas reconstruire la barre des tâches à chaque clic : Safari sur iPhone peut alors ignorer le toucher.
+  - Ne pas remettre les images d'ambiance (« mood ») dans le couloir : elles ont été déplacées vers le bureau le 13 novembre 2026.
+
+## Points incertains
+
+- Le statut réel n'est écrit nulle part : le projet peut être terminé plutôt qu'en pause.
+- Il n'y a ni README, ni CLAUDE.md, ni fichier de notes ou de tâches. L'objectif est donc déduit du contenu des pages.
+- Les tâches ouvertes et leur ordre sont à confirmer. Certains champs vides sont peut-être voulus.
+- Je ne sais pas s'il existe une copie du projet sur ton ordinateur, ni à quel endroit.
+- Je n'ai pas ouvert le site en ligne. Son adresse et son état viennent de GitHub.
+- En local, j'ai vérifié que les trois pages répondent, mais pas leur affichage dans un navigateur.
+- La branche déployée porte un nom technique créé par Claude. Je ne sais pas si ce choix est volontaire.
+- Je ne sais pas où sont conservées les photos originales. Le dépôt contient des versions allégées.
